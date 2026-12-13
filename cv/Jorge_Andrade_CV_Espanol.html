@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jorge Luis Andrade Yustiz — Desarrollador Full Stack CV (Español)</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.45in 0.52in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      font-size: 9.6pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #0369a1;
+      text-decoration: none;
+    }
+
+    .header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .name {
+      font-size: 19pt;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+
+    .headline {
+      font-size: 10.4pt;
+      font-weight: 600;
+      color: #0284c7;
+      margin-top: 2px;
+    }
+
+    .contact-row {
+      margin-top: 6px;
+      font-size: 8.8pt;
+      color: #334155;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      line-height: 1.35;
+    }
+
+    .contact-row span.sep {
+      color: #94a3b8;
+    }
+
+    section {
+      margin-bottom: 11px;
+    }
+
+    h2 {
+      font-size: 10pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    .summary {
+      color: #334155;
+      text-align: left;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 3.5px;
+    }
+
+    .skill-row {
+      font-size: 9.2pt;
+      color: #334155;
+    }
+
+    .skill-row strong {
+      color: #0f172a;
+    }
+
+    .entry {
+      margin-bottom: 9px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry-title {
+      font-size: 9.9pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .entry-org {
+      font-weight: 600;
+      color: #0369a1;
+    }
+
+    .entry-date {
+      font-size: 8.7pt;
+      font-weight: 600;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 8.6pt;
+      color: #64748b;
+      margin-top: 1px;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin-left: 16px;
+      margin-top: 3px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      color: #334155;
+    }
+
+    li strong {
+      color: #0f172a;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 18px;
+      break-inside: avoid;
+    }
+
+    .edu-item {
+      margin-bottom: 6px;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 9.4pt;
+    }
+
+    .edu-meta {
+      font-size: 8.7pt;
+      color: #475569;
+    }
+
+    .cert-list {
+      font-size: 9pt;
+      color: #334155;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="name">JORGE LUIS ANDRADE YUSTIZ</div>
+    <div class="headline">Desarrollador Web Full Stack | TypeScript · React · Astro · Node.js · PHP 8 · MySQL y PostgreSQL</div>
+    <div class="contact-row">
+      <span>Buenos Aires, Argentina (Remoto / Internacional)</span>
+      <span class="sep">|</span>
+      <span>+54 11 3509 8197</span>
+      <span class="sep">|</span>
+      <a href="mailto:profesorjand@gmail.com">profesorjand@gmail.com</a>
+    </div>
+    <div class="contact-row" style="margin-top: 2px;">
+      <a href="https://www.linkedin.com/in/profesorjand/">linkedin.com/in/profesorjand</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/ProfesorJand">github.com/ProfesorJand</a>
+      <span class="sep">|</span>
+      <a href="https://profesorjand.github.io/portfolio/">profesorjand.github.io/portfolio</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Perfil Profesional</h2>
+    <p class="summary">
+      Desarrollador Web Full Stack con más de 5 años de experiencia práctica diseñando, migrando y operando plataformas web de alto tráfico, APIs REST y herramientas SaaS internas con TypeScript, React, Astro, Node.js, PHP 8, MySQL y PostgreSQL. Trayectoria comprobada en producción atendiendo a <strong>más de 1.6M de usuarios</strong> y <strong>14M+ de páginas vistas</strong>, con foco en SEO técnico, pipelines automatizados de datos (Node.js y Playwright), autenticación/RBAC, integración de pagos y flujos CI/CD. Formación como Ingeniero Industrial que aporta análisis estructurado de causa raíz, optimización de procesos y diseño pragmático de sistemas.
+    </p>
+  </section>
+
+  <section>
+    <h2>Habilidades Técnicas</h2>
+    <div class="skills-grid">
+      <div class="skill-row"><strong>Lenguajes:</strong> TypeScript, JavaScript (ES6+), PHP 8, Python, SQL, HTML5, CSS3.</div>
+      <div class="skill-row"><strong>Frontend:</strong> React 19, Astro 6, Redux Toolkit, Nanostores, Vite, PWA, Phaser 4, CSS Modules, Diseño Responsivo, Figma.</div>
+      <div class="skill-row"><strong>Backend y APIs:</strong> Node.js, Express.js, APIs REST, WebSockets, PHP 8.2 sin dependencias, Cron Jobs, SMTP propio e invitaciones .ics, Google APIs.</div>
+      <div class="skill-row"><strong>Bases de Datos y Autenticación:</strong> MySQL, PostgreSQL, Sequelize, Google OAuth 2.0 (JWT OpenSSL), Auth0, RBAC, 2FA, Mercado Pago.</div>
+      <div class="skill-row"><strong>Testing, DevOps y SEO:</strong> Vitest, Playwright, Git, GitHub Actions, GitHub Pages, CI/CD, Linux/cPanel, SEO Técnico, JSON-LD, Sitemaps XML, Core Web Vitals, Google Search Console, Google Analytics.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiencia Profesional</h2>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Desarrollador Full Stack y Webmaster — <span class="entry-org">Indus3pro (Indus3 Entertainment Group)</span></div>
+        <div class="entry-date">Abril 2026 – Actualidad</div>
+      </div>
+      <div class="entry-sub">Plataforma Comercial de Producción de Eventos y Booking de Artistas · <a href="https://indus3pro.com">indus3pro.com</a></div>
+      <ul>
+        <li>Diseñé y desarrollé desde cero la plataforma comercial de Indus3pro con una arquitectura modular en <strong>Astro 6 y React 19</strong>, estilos inlined y diseño responsivo orientado a Venezuela y Latinoamérica.</li>
+        <li>Implementé <strong>pipelines pre-build en Node.js</strong> para sincronizar eventos próximos y pasados, biografías de artistas, sliders y blog directamente desde MySQL y una API REST propia en PHP (<code>api.indus3pro.com</code>).</li>
+        <li>Configuré la base de SEO técnico con esquemas estructurados <strong>JSON-LD</strong> (Organization/WebSite), generación automática de sitemaps XML, URLs canónicas, integraciones con Google APIs y automatización con Playwright.</li>
+        <li>Gestiono despliegues en producción, hosting, optimización de rendimiento y evolución continua del sitio según los objetivos comerciales.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Desarrollador Full Stack — <span class="entry-org">Globix</span></div>
+        <div class="entry-date">Enero 2025 – Diciembre 2025</div>
+      </div>
+      <ul>
+        <li>Lideré la migración de una aplicación web existente a <strong>Astro</strong>, mejorando la modularidad del frontend, la compatibilidad entre sistemas y la mantenibilidad a largo plazo.</li>
+        <li>Reestructuré capas de frontend, backend y base de datos relacional para optimizar el flujo de datos y la estabilidad general de la plataforma.</li>
+        <li>Diagnostiqué y resolví <strong>76 conflictos críticos de dependencias e incompatibilidades de paquetes</strong>, estabilizando los entornos de compilación y producción.</li>
+        <li>Implementé mensajería bidireccional en tiempo real mediante <strong>WebSockets</strong> para soportar comunicación directa entre usuarios.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Desarrollador Full Stack y Webmaster — <span class="entry-org">Guiadeparche.com</span></div>
+        <div class="entry-date">Enero 2020 – Actualidad</div>
+      </div>
+      <div class="entry-sub">Plataforma Líder de Teamfight Tactics en Español · <a href="https://guiadeparche.com">guiadeparche.com</a></div>
+      <ul>
+        <li>Arquitecté, escalé y mantengo una plataforma de alto tráfico que supera <strong>1.6M+ usuarios</strong>, <strong>14M+ páginas vistas</strong>, <strong>11M+ sesiones</strong>, <strong>5.5M+ impresiones anuales en Google</strong> y <strong>374K+ clics orgánicos/año</strong>.</li>
+        <li>Migré la infraestructura desde WordPress hacia un frontend híbrido en <strong>Astro + React + TypeScript</strong> con despliegue automatizado vía GitHub Actions, conectado a MySQL y APIs REST en PHP alojadas en GoDaddy.</li>
+        <li>Desarrollé <strong>pipelines automatizados en Node.js y Playwright</strong> para procesar recursos y actualizar datos de cada parche automáticamente, junto con un CMS administrativo, autenticación y suscripciones premium.</li>
+        <li>Implementé controles avanzados de SEO técnico (reglas dinámicas de exclusión en sitemap desde MySQL, metadatos, Core Web Vitals, Search Console/Analytics) y envíos transaccionales HTML/PHP (SPF, DKIM, DMARC) apoyando una marca con <strong>más de 100K suscriptores en YouTube</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Desarrollador Full Stack (Líder de Equipo) — <span class="entry-org">Proyecto Final Henry Bootcamp</span></div>
+        <div class="entry-date">Octubre 2022 – Noviembre 2022</div>
+      </div>
+      <ul>
+        <li>Lideré un equipo de <strong>7 desarrolladores</strong> en la creación de un e-commerce full-stack con React, Redux, Node.js, Express y PostgreSQL.</li>
+        <li>Integré la pasarela de pagos <strong>Mercado Pago</strong>, autenticación con <strong>Auth0</strong> y diseñé el esquema relacional de base de datos bajo metodología ágil.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyectos Destacados de Ingeniería</h2>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Recordatorio Universal — <span class="entry-org">SaaS de Tareas y Recordatorios Inteligentes (Producción Interna)</span></div>
+        <div class="entry-date"><a href="https://github.com/ProfesorJand/recordatorio-universal">github.com/ProfesorJand/recordatorio-universal</a></div>
+      </div>
+      <ul>
+        <li>Desarrollé una plataforma colaborativa full-stack de seguimiento de tareas y escalamiento automático para equipos en distintas zonas horarias con <strong>PWA en Astro + React + TypeScript</strong>, gráficas analíticas en Canvas y CI/CD con GitHub Actions.</li>
+        <li>Construí una <strong>API REST en PHP 8.2 sin dependencias externas</strong> con verificación JWT de Google OAuth vía OpenSSL, mailer SMTP propio, invitaciones <code>.ics</code> a Google Calendar, motor Cron cada 5 minutos, RBAC granular, tareas vinculadas bloqueantes, normalización UTC, cola por horario laboral y sincronización de solo lectura con Google Calendar/Tasks.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Statshift — <span class="entry-org">RPG Web de Acción y Motor de Simulación (I+D Activo)</span></div>
+        <div class="entry-date"><a href="https://github.com/ProfesorJand/Statshift">github.com/ProfesorJand/Statshift</a></div>
+      </div>
+      <ul>
+        <li>Diseñé un RPG web side-scroller con reasignación de estadísticas en tiempo real aplicando desacoplamiento estricto: motor de combate y balance en <strong>TypeScript puro</strong> (<code>src/core</code>) totalmente independiente del renderizado en <strong>Phaser 4</strong> y los paneles de <strong>React 19</strong>.</li>
+        <li>Implementé pruebas unitarias con <strong>Vitest</strong> que garantizan invariantes matemáticos de equilibrio, un simulador headless de batallas por CLI (<code>tsx</code>) y un pipeline procedural en <strong>Python (Cairo, OpenCV, NumPy)</strong> para generar sprites animados y capas parallax de mazmorra por código.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="two-col">
+      <div>
+        <h2>Educación</h2>
+        <div class="edu-item">
+          <div class="edu-title">Full Stack Web Developer — Henry Bootcamp</div>
+          <div class="edu-meta">Programa intensivo de 700 horas · Abril 2022 – Septiembre 2022</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-title">Ingeniero Industrial — UNEXPO</div>
+          <div class="edu-meta">Lara, Venezuela · Marzo 2006 – Octubre 2015</div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Idiomas y Certificaciones</h2>
+        <div class="cert-list">
+          <strong>Idiomas:</strong> Español (Nativo) · Inglés (B2 — Intermedio Alto)<br />
+          <strong>Certificaciones:</strong> Scrum Foundation Professional (SFPC), Full Stack Web Developer (Henry), SQL, JavaScript, PHP y Python (SoloLearn).
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

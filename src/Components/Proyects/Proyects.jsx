@@ -1,147 +1,80 @@
-import React, { useEffect, useRef } from 'react';
-import Style from './proyects.module.css';
-import { FaEye, FaStar } from 'react-icons/fa';
-import { BiGitRepoForked } from 'react-icons/bi';
-import imgNoAvailable from '../../Images/no-image-available.jpg';
-import repo from '../../json/repositories.json';
-import orgs from '../../json/organitations.json';
+import React from 'react';
+import { FiExternalLink, FiGithub } from 'react-icons/fi';
+import { FEATURED_PROJECTS, UI_COPY } from '../../data/portfolioData';
+import Styles from './proyects.module.css';
 
 export default function Proyects({ lenguage }) {
-  const githubProyects = {
-    es: 'Proyectos - Github',
-    en: 'Github - Proyects',
-  };
-  const githubOrganization = {
-    es: 'Organizaciones - Github',
-    en: 'Github - Organitations',
-  };
-  const containerRef = useRef(null);
-
-  useEffect(() => {
-      const container = containerRef.current;
-      if (container) {
-        const handleWheel = (e) => {
-          if (e.deltaY !== 0) {
-            e.preventDefault();
-            container.scrollLeft += e.deltaY;
-          }
-        };
-        // Passive false to allow preventDefault
-        container.addEventListener('wheel', handleWheel, { passive: false });
-        return () => container.removeEventListener('wheel', handleWheel);
-      }
-    }, []);
+  const copy = UI_COPY[lenguage].projects;
 
   return (
-    <>
-      <section id="proyects">
-        <div className="tituloH2">
-          <h2>{githubProyects[lenguage]}</h2>
-        </div>
-        <div className={Style.containerProyects} ref={containerRef}>
-          {repo &&
-            repo.map((r) => {
-              return (
-                <div
-                  className={`${Style.container} mySlides w3-animate-fading`}
-                  key={r.id}
-                >
-                  <h2>{r.name[lenguage]}</h2>
-                  <img
-                    className={`${Style.img_thumbnail}`}
-                    src={`https://raw.githubusercontent.com/${r.full_name}/main/thumbnail.png`}
-                    onError={({ currentTarget }) => {
-                      currentTarget.onerror = null; // prevents looping
-                      currentTarget.src = imgNoAvailable;
-                    }}
-                    alt={'Repo thumbnail ' + r.full_name}
-                  />
-                  <p>{r.description[lenguage]}</p>
-                  <div className={Style.Info_Actions_Github}>
-                    <div>
-                      <FaStar></FaStar> {r.stargazers_count}
-                    </div>
-                    <div>
-                      <FaEye></FaEye> {r.watchers_count}
-                    </div>
-                    <div>
-                      <BiGitRepoForked></BiGitRepoForked> {r.forks_count}
-                    </div>
-                  </div>
-                  <div className={Style.containersCTA}>
-                    <input
-                      className={Style.InputGithub}
-                      value="Repository"
-                      type="button"
-                      onClick={() => {
-                        window.open(r.github_url, '_blank');
-                      }}
-                    ></input>
-                    {r.homepage && (
-                      <input
-                        className={Style.InputGithub}
-                        value="Deploy"
-                        type="button"
-                        onClick={() => {
-                          window.open(r.homepage, '_blank');
-                        }}
-                      ></input>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-        </div>
-      </section>
-      <section id="organizations">
-        <div className="tituloH2">
-          <h2>{githubOrganization[lenguage]}</h2>
-        </div>
-        <div className={Style.containerOrganitation}>
-          {orgs &&
-            orgs.map((r) => {
-              return (
-                <div
-                  className={`${Style.container} mySlides w3-animate-fading`}
-                  key={r.id}
-                >
-                  <h2>{r.name[lenguage]}</h2>
-                  <img
-                    className={`${Style.img_thumbnail}`}
-                    src={r.avatar_url}
-                    onError={({ currentTarget }) => {
-                      currentTarget.onerror = null; // prevents looping
-                      currentTarget.src = imgNoAvailable;
-                    }}
-                    alt={'Repo thumbnail ' + r.full_name}
-                  />
-                  <p>{r.description[lenguage]}</p>
-                  <div className={Style.Info_Actions_Github}>
-                    <div>
-                      <FaStar></FaStar> {r.stargazers_count}
-                    </div>
-                    <div>
-                      <FaEye></FaEye> {r.watchers_count}
-                    </div>
-                    <div>
-                      <BiGitRepoForked></BiGitRepoForked> {r.forks_count}
-                    </div>
-                    {}
-                  </div>
+    <section id="projects" className="sectionBlock">
+      <div className="sectionHeader">
+        <p className="sectionEyebrow">{copy.eyebrow}</p>
+        <h2 className="sectionTitle">{copy.title}</h2>
+        <p className="sectionSubtitle">{copy.subtitle}</p>
+      </div>
 
-                  <input
-                    className={Style.InputGithub}
-                    value="Go Repository"
-                    type="button"
-                    onClick={() => {
-                      window.open(r.github_url, '_blank');
-                    }}
-                  ></input>
-                </div>
-              );
-            })}
-        </div>
-      </section>
-    </>
+      <div className={Styles.grid}>
+        {FEATURED_PROJECTS.map((project) => (
+          <article key={project.id} className={`${Styles.card} ${Styles[project.accent]}`}>
+            <div className={Styles.previewWrap}>
+              <img
+                src={project.image}
+                alt={`${project.name} preview`}
+                className={Styles.previewImg}
+                loading="lazy"
+              />
+              <span className={Styles.statusBadge}>{project.status[lenguage]}</span>
+            </div>
+
+            <div className={Styles.body}>
+              <div className={Styles.titleBlock}>
+                <h3 className={Styles.projectName}>{project.name}</h3>
+                <p className={Styles.tagline}>{project.tagline[lenguage]}</p>
+              </div>
+
+              <p className={Styles.description}>{project.description[lenguage]}</p>
+
+              <ul className={Styles.highlights}>
+                {project.highlights[lenguage].map((item, idx) => (
+                  <li key={idx}>{item}</li>
+                ))}
+              </ul>
+
+              <div className={Styles.stackList}>
+                {project.stack.map((tech) => (
+                  <span key={tech} className={Styles.techChip}>
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <div className={Styles.actions}>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={Styles.liveBtn}
+                  >
+                    <span>{project.liveType === 'login' ? copy.loginBtn : copy.liveBtn}</span>
+                    <FiExternalLink size={15} aria-hidden="true" />
+                  </a>
+                )}
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={Styles.codeBtn}
+                >
+                  <FiGithub size={15} aria-hidden="true" />
+                  <span>{copy.codeBtn}</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
   );
 }

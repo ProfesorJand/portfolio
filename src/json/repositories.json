@@ -1,100 +1,58 @@
 [
   {
-    "id": 762794191,
+    "id": "guiadeparche",
     "name": {
       "es": "Guiadeparche",
       "en": "Guiadeparche"
     },
     "full_name": "ProfesorJand/guiadeparche-tft",
-    "private": false,
-    "owner": "ProfesorJand",
     "github_url": "https://github.com/ProfesorJand/guiadeparche-tft",
+    "homepage": "https://guiadeparche.com",
     "description": {
-      "es": "Pagina de guias de juegos enfocados en Teamfight Tactics y luego se expande a otros juegos de Riots y otros temas gamers",
-      "en": "Game guides website focused on Teamfight Tactics and then expands to other Riot games and other gamer topics"
-    },
-    "fork": false,
-    "created_at": "2024-02-24T17:55:25Z",
-    "updated_at": "2024-02-24T21:31:47Z",
-    "pushed_at": "2024-03-05T17:57:18Z",
-    "homepage": "https://guiadeparche.com/tft/",
-    "size": 68,
-    "stargazers_count": 0,
-    "watchers_count": 0,
-    "language": ["HTML", "CSS", "JavaScript"],
-    "forks_count": 0,
-    "visibility": "public",
-    "default_branch": "main"
+      "es": "La plataforma de Teamfight Tactics más utilizada en español (1.6M+ usuarios, 14M+ páginas vistas), con arquitectura híbrida Astro + React, MySQL, PHP y pipelines Playwright.",
+      "en": "The leading Spanish-language Teamfight Tactics platform (1.6M+ users, 14M+ page views), powered by Astro + React, MySQL, PHP REST APIs, and Playwright pipelines."
+    }
   },
   {
-    "id": 704183332,
-    "name": { "es": "App de mensajeria", "en": "Messaging application" },
-    "full_name": "ProfesorJand/aplicacion-de-mensajeria",
-    "private": false,
-    "owner": "profesorjand",
-    "description": {
-      "es": "Lugar para difundir mensajes entre múltiples usuarios conectando por websocket.io",
-      "en": "Place to broadcast messages between multiple users connecting through websocket.io"
+    "id": "recordatorio-universal",
+    "name": {
+      "es": "Recordatorio Universal",
+      "en": "Recordatorio Universal"
     },
-    "github_url": "https://github.com/ProfesorJand/aplicacion-de-mensajeria",
-    "homepage": "https://profesorjand.github.io/aplicacion-de-mensajeria/",
-    "language": ["HTML", "CSS", "Javascript"],
-    "stargazers_count": 0,
-    "watchers_count": 0,
-    "forks_count": 0,
-    "visibility": "public",
-    "default_branch": "main",
-    "fork": false,
-    "created_at": "2023-10-12T17:59:07Z",
-    "updated_at": "2023-10-12T23:49:32Z",
-    "pushed_at": "2024-01-10T00:26:33Z"
+    "full_name": "ProfesorJand/recordatorio-universal",
+    "github_url": "https://github.com/ProfesorJand/recordatorio-universal",
+    "homepage": "https://profesorjand.github.io/recordatorio-universal/",
+    "description": {
+      "es": "SaaS interno de gestión de tareas y recordatorios inteligentes con PHP 8.2 sin dependencias, Google OAuth OpenSSL, .ics, Cron cada 5 min y PWA en Astro + React.",
+      "en": "Internal team task & smart reminder SaaS with zero-dependency PHP 8.2 REST API, OpenSSL Google OAuth, .ics calendar invites, 5-min Cron engine, and Astro + React PWA."
+    }
   },
   {
-    "id": 532109837,
-    "name": { "es": "Dogs API", "en": "Dogs API" },
-    "full_name": "ProfesorJand/Dogs-PI-Soy-Henry",
-    "private": false,
-    "owner": "ProfesorJand",
-    "github_url": "https://github.com/ProfesorJand/Dogs-PI-Soy-Henry",
-    "description": {
-      "es": "Proyecto Front-Back-End y Base de Datos",
-      "en": "Front-Back-End & Database project"
+    "id": "indus3",
+    "name": {
+      "es": "Indus3 Pro",
+      "en": "Indus3 Pro"
     },
-    "fork": false,
-    "created_at": "2022-09-02T23:54:45Z",
-    "updated_at": "2022-12-05T22:21:16Z",
-    "pushed_at": "2022-12-16T05:55:39Z",
+    "full_name": "ProfesorJand/indus3",
+    "github_url": "https://github.com/ProfesorJand/indus3",
+    "homepage": "https://indus3pro.com",
+    "description": {
+      "es": "Plataforma corporativa y directorio de eventos/artistas para Indus3 Entertainment Group con Astro 6, React 19, pipelines pre-build de MySQL y SEO estructurado JSON-LD.",
+      "en": "Commercial corporate platform and event/artist booking directory for Indus3 Entertainment Group built with Astro 6, React 19, Node.js MySQL ingestion pipelines, and JSON-LD SEO."
+    }
+  },
+  {
+    "id": "statshift",
+    "name": {
+      "es": "Statshift",
+      "en": "Statshift"
+    },
+    "full_name": "ProfesorJand/Statshift",
+    "github_url": "https://github.com/ProfesorJand/Statshift",
     "homepage": null,
-    "size": 11372,
-    "stargazers_count": 3,
-    "watchers_count": 3,
-    "language": ["HTML", "CSS", "JavaScript"],
-    "forks_count": 0,
-    "visibility": "public",
-    "default_branch": "main"
-  },
-  {
-    "id": 753759095,
-    "name": { "es": "Formulario Dosha", "en": "Dosha Form" },
-    "full_name": "ProfesorJand/SeroptimoForm",
-    "private": false,
-    "owner": "ProfesorJand",
-    "github_url": "https://github.com/ProfesorJand/SeroptimoForm",
     "description": {
-      "es": "Descubrir que tipo de dosha eres mediante un formulario",
-      "en": "Discover what type of dosha you are using a form"
-    },
-    "fork": false,
-    "created_at": "2024-02-06T18:33:23Z",
-    "updated_at": "2024-02-07T18:07:17Z",
-    "pushed_at": "2024-02-20T17:33:33Z",
-    "homepage": "https://profesorjand.github.io/SeroptimoForm/",
-    "size": 76,
-    "stargazers_count": 0,
-    "watchers_count": 0,
-    "language": ["HTML", "CSS", "JavaScript"],
-    "forks_count": 0,
-    "visibility": "public",
-    "default_branch": "main"
+      "es": "RPG web de acción con motor de combate/balance desacoplado en TypeScript puro, Phaser 4, React 19, tests Vitest, simulador CLI y arte procedural en Python.",
+      "en": "Browser action RPG with a decoupled pure TypeScript combat/balance engine, Phaser 4, React 19, Vitest balance invariants, headless CLI simulator, and Python procedural art."
+    }
   }
 ]

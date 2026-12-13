@@ -1,159 +1,96 @@
 import React from 'react';
-import Style from './perfil.module.css';
+import { FiDownload, FiArrowDownRight, FiMapPin } from 'react-icons/fi';
 import ImgJorge from '../../Images/Foto_cuadrada_Jorge.jpg';
 import SocialMedia from '../SocialMedia/SocialMedia.jsx';
+import { PROFILE, UI_COPY } from '../../data/portfolioData';
+import Styles from './perfil.module.css';
 
 export default function Perfil({ lenguage }) {
-  const name = 'Jorge';
-  const lastName = 'Andrade';
-  const pdfEspanol = '/Jorge_Andrade_CV_Español.pdf';
-  const pdfEnglish = '/Jorge_Andrade_CV_English.pdf';
-  const pathPDFEspanol =
-    window.location.origin + window.location.pathname + pdfEspanol;
-  const pathPDFEnglish =
-    window.location.origin + window.location.pathname + pdfEnglish;
-  const textAboutMe = {
-    es: {
-      aboutMe: 'Acerca de mí',
-      degree: 'Desarrollador Full Stack',
-      text1: 'con formación como',
-      ingDegree: 'Ingeniero Industrial',
-      text2: 'Experiencia trabajando en',
-      NodeJS: 'NodeJS',
-      React: 'React',
-      Redux: 'Redux',
-      SQL: 'SQL',
-      text3: 'entre otras tecnologías del sector. Creador pagina web',
-      webPage: 'guiadeparche.com',
-      text4: 'posicionada como',
-      number: 'Top',
-      text5: 'en',
-      SEO: 'SEO',
-      text6:
-        '. Me destaco por pensamento creativo, resolución de problemas, trabajo en equipo, comunicación y autonomía.',
-      text7: 'Descargar mi ',
-      CV: 'CV 👇',
-      lenguage: '(Español - Ingles)',
-    },
-    en: {
-      aboutMe: 'About me',
-      degree: 'Full Stack Developer',
-      text1: 'with formation in',
-      ingDegree: 'Industrial Engineer',
-      text2: 'Experience in',
-      NodeJS: 'NodeJS',
-      React: 'React',
-      Redux: 'Redux',
-      SQL: 'SQL',
-      text3: 'among other technologies in the sector. Website creator',
-      webPage: 'guiadeparche.com',
-      text4: 'position',
-      number: 'Top',
-      text5: 'in',
-      SEO: 'SEO',
-      text6:
-        '. I stand out for creative thinking, problem solving, teamwork, communication and autonomy.',
-      text7: 'Download my ',
-      CV: 'CV 👇',
-      lenguage: '(Spanish - English)',
-    },
-  };
+  const copy = UI_COPY[lenguage].hero;
+  const publicUrl = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+  const pathPDFEspanol = `${publicUrl}${PROFILE.cvFiles.es}`;
+  const pathPDFEnglish = `${publicUrl}${PROFILE.cvFiles.en}`;
 
   return (
-    <section id="aboutMe">
-      <div className="tituloH2" id="aboutMe">
-        <h1>{textAboutMe[lenguage]['aboutMe']}</h1>
-      </div>
-      <div className={Style.container}>
-        <div className={Style.containerLeft}>
-          <h3 className="tituloH2">{name + ' ' + lastName}</h3>
-          <p>
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['degree']}
-            </span>{' '}
-            {textAboutMe[lenguage]['text1']}{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['ingDegree']}
-            </span>
-            . {textAboutMe[lenguage]['text2']}{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['NodeJS']}
-            </span>
-            ,{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['React']}
-            </span>
-            ,{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['Redux']}
-            </span>
-            ,{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['SQL']}
-            </span>{' '}
-            {textAboutMe[lenguage]['text3']}{' '}
-            <a className={Style.spanText} href="https://guiadeparche.com">
-              {textAboutMe[lenguage]['webPage']}
-            </a>{' '}
-            {textAboutMe[lenguage]['text4']}{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['number']}
-            </span>{' '}
-            {textAboutMe[lenguage]['text5']}{' '}
-            <span className={Style.spanText}>
-              {textAboutMe[lenguage]['SEO']}
-            </span>
-            {textAboutMe[lenguage]['text6']}
-          </p>
+    <section id="aboutMe" className={Styles.heroSection}>
+      <div className={Styles.heroCard}>
+        <div className={Styles.topAccentBar} aria-hidden="true" />
 
-          <div className={Style.containerCVAll}>
-            <p>
-              {textAboutMe[lenguage]['text7']}{' '}
-              <span className={Style.spanText}>
-                {textAboutMe[lenguage]['CV']}
-              </span>{' '}
-              {textAboutMe[lenguage]['lenguage']}
-            </p>
-            <div className={Style.containerCV}>
-              <div className={Style.containerCV_Img}>
-                <a href={pathPDFEspanol} download="Jorge Andrade CV Español">
-                  <img
-                    src="https://img.icons8.com/fluency/48/null/worker-id-card.png"
-                    alt="Curriculum ES"
-                  />
-                  <img
-                    className={Style.flag}
-                    src="https://img.icons8.com/?size=100&id=ly7tzANRt33n&format=png&color=000000"
-                    alt="Bandera español"
-                    width={'25px'}
-                  />
-                </a>
-              </div>
-              <div className={Style.containerCV_Img}>
-                <a href={pathPDFEnglish} download="Jorge Andrade CV English">
-                  <img
-                    src="https://img.icons8.com/fluency/48/null/worker-id-card.png"
-                    alt="Curriculum EN"
-                  />
-                  <img
-                    className={Style.flag}
-                    src="https://img.icons8.com/color/48/null/usa-circular.png"
-                    alt="Flag USA"
-                    width={'25px'}
-                  />
-                </a>
-              </div>
+        <div className={Styles.heroGrid}>
+          <div className={Styles.heroLeft}>
+            <div className={Styles.statusPill}>
+              <span className={Styles.statusDot} aria-hidden="true" />
+              <span>{copy.badge}</span>
+            </div>
+
+            <div className={Styles.nameRow}>
+              <h1 className={Styles.name}>{PROFILE.name}</h1>
+              <span className={Styles.handle}>{PROFILE.handle}</span>
+            </div>
+
+            <div className={Styles.roleLine}>
+              <span className={Styles.roleTitle}>{copy.role}</span>
+              <span className={Styles.roleSep}>·</span>
+              <span className={Styles.stackMono}>{copy.stackLine}</span>
+            </div>
+
+            <p className={Styles.headline}>{copy.headline}</p>
+            <p className={Styles.summary}>{copy.summary}</p>
+
+            <div className={Styles.locationRow}>
+              <FiMapPin aria-hidden="true" />
+              <span>{PROFILE.location[lenguage]}</span>
+            </div>
+
+            <div className={Styles.ctaRow}>
+              <a href="#projects" className={Styles.btnPrimary}>
+                <span>{copy.viewProjects}</span>
+                <FiArrowDownRight aria-hidden="true" />
+              </a>
+
+              <a
+                href={pathPDFEspanol}
+                download="Jorge_Andrade_CV_Espanol.pdf"
+                className={Styles.btnSecondary}
+              >
+                <FiDownload aria-hidden="true" />
+                <span>{copy.downloadEs}</span>
+              </a>
+
+              <a
+                href={pathPDFEnglish}
+                download="Jorge_Andrade_CV_English.pdf"
+                className={Styles.btnSecondary}
+              >
+                <FiDownload aria-hidden="true" />
+                <span>{copy.downloadEn}</span>
+              </a>
+            </div>
+
+            <div className={Styles.socialRow}>
+              <SocialMedia />
             </div>
           </div>
-          <SocialMedia />
+
+          <div className={Styles.heroRight}>
+            <div className={Styles.portraitFrame}>
+              <img
+                src={ImgJorge}
+                alt="Jorge Luis Andrade Yustiz"
+                className={Styles.portraitImg}
+              />
+            </div>
+          </div>
         </div>
-        <div className={Style.containerRight}>
-          <img
-            //className={Style["image-cropped-transform"]}
-            className={Style.imgProfile}
-            src={ImgJorge}
-            alt="ProfesorJand Perfil Img"
-          />
+
+        <div className={Styles.metricsGrid}>
+          {copy.metrics.map((metric) => (
+            <div key={metric.label} className={Styles.metricCard}>
+              <span className={Styles.metricValue}>{metric.value}</span>
+              <span className={Styles.metricLabel}>{metric.label}</span>
+              <span className={Styles.metricSub}>{metric.sub}</span>
+            </div>
+          ))}
         </div>
       </div>
     </section>

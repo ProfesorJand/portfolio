@@ -1,6 +1,4 @@
 .home-wrapper {
-  height: 100vh;
-  overflow-y: scroll;
-  scroll-behavior: smooth;
-  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
 }

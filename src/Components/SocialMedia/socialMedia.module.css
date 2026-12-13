@@ -1,34 +1,26 @@
-.container{
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-.react-icons{
-    width: 3rem;
-    height: 3rem;
-    transition: 1s;
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, transform 0.16s ease;
 }
 
-.react-icons:hover{
-    fill: aqua;
-    cursor: pointer;
-    transform: scale(1.2);
-}
-
-.react-icons-github{
-    fill: black;
-}
-
-.react-icons-linkedin{
-    fill: rgb(45, 78, 186);
-}
-
-.react-icons-instagram{
-    fill:  #fd5949;
-}
-
-.react-icons-youtube{
-    fill:  red;
+.iconBtn:hover {
+  color: var(--accent-sky);
+  border-color: rgba(56, 189, 248, 0.5);
+  background: rgba(56, 189, 248, 0.08);
+  transform: translateY(-1px);
 }
