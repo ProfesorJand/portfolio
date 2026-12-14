@@ -1,5 +1,5 @@
 import React from 'react';
-import { BsGithub, BsLinkedin, BsYoutube } from 'react-icons/bs';
+import { BsGithub, BsLinkedin } from 'react-icons/bs';
 import { FiMail } from 'react-icons/fi';
 import { PROFILE } from '../../data/portfolioData';
 import Styles from './socialMedia.module.css';
@@ -37,17 +37,6 @@ export default function SocialMedia() {
       >
         <FiMail size={19} />
         <span>Email</span>
-      </a>
-      <a
-        href={PROFILE.links.youtube}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={Styles.iconBtn}
-        aria-label="YouTube"
-        title="YouTube"
-      >
-        <BsYoutube size={19} />
-        <span>YouTube</span>
       </a>
     </div>
   );

@@ -16,7 +16,6 @@ export const PROFILE = {
   links: {
     github: 'https://github.com/ProfesorJand',
     linkedin: 'https://www.linkedin.com/in/profesorjand/',
-    youtube: 'https://www.youtube.com/@profesorjand',
     email: 'mailto:profesorjand@gmail.com',
   },
   cvFiles: {
